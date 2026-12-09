@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use GapLens in research, cite the version you used.
+title: GapLens
+type: software
+version: 2.1.1
+authors:
+  - family-names: Rahman Joy
+    given-names: Mahfujur
+    affiliation: "Center for Environmental and Geographic Information Services (CEGIS); Institute of Water and Flood Management (IWFM), BUET, Dhaka, Bangladesh"
+    orcid: https://orcid.org/0009-0003-4202-9776
+url: https://github.com/MeawMan/gaplens
+license: MIT

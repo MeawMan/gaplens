@@ -1,0 +1,1206 @@
+{
+ "version": "v2",
+ "trained_on": "seeds [1, 2, 3, 4, 5]",
+ "n_cases": 110,
+ "preset": "balanced",
+ "scale": 4.0,
+ "strength": 3.0,
+ "adjust": {
+  "rainfall": {
+   "random_forest": 1.436,
+   "xgboost": 0.922,
+   "lightgbm": 1.133,
+   "extra_trees": 1.439,
+   "nearest_neighbor": 0.873,
+   "rain_quantile_mapping": 1.694,
+   "hist_gradient_boosting": 1.107,
+   "rain_local_scaling": 1.692,
+   "idw": 0.905,
+   "mlp": 0.873,
+   "kriging": 0.895,
+   "rain_two_step": 0.119,
+   "pchip": -1.005,
+   "rain_regression_merge": 1.198,
+   "linear": -0.981,
+   "rain_simolo": 0.906,
+   "akima": -1.17,
+   "normal_ratio": 0.672,
+   "lagged_regression": -0.242,
+   "locf": -0.942,
+   "analog_knn": 0.137,
+   "mice": 0.209,
+   "linear_regression": -0.077,
+   "em_mvn": -0.164,
+   "svr": -0.099,
+   "dynreg_arma": -0.464,
+   "pca_iterative": -0.093,
+   "linear_regression_resid": -0.114,
+   "rain_weather_generator": 0.215,
+   "spline": -1.541,
+   "moving_mean": -0.972,
+   "moving_median": -0.893,
+   "ssa": -0.83,
+   "matrix_completion": -0.688,
+   "state_space_uc": -0.53,
+   "arima_kalman": -0.508,
+   "gp_local": -1.12,
+   "stl_interp": -0.77,
+   "climatology_median": -0.844,
+   "climatology_mean": -0.538,
+   "harmonic_regression": -0.72
+  },
+  "streamflow": {
+   "dynreg_arma": 1.084,
+   "flow_gr4j_errcorr": 1.037,
+   "mlp": 1.123,
+   "akima": 0.19,
+   "flow_gr4j": 0.676,
+   "pchip": -0.013,
+   "xgboost": 0.834,
+   "stl_interp": 0.038,
+   "lightgbm": 0.783,
+   "flow_fdc_transfer": 1.055,
+   "hist_gradient_boosting": 0.691,
+   "moving_median": -0.424,
+   "random_forest": 0.477,
+   "moving_mean": -0.487,
+   "arima_kalman": -0.427,
+   "linear": -0.266,
+   "flow_recession": -0.587,
+   "extra_trees": 0.476,
+   "svr": 0.416,
+   "linear_regression": 0.864,
+   "lagged_regression": 0.945,
+   "state_space_uc": -0.596,
+   "flow_lagged_routing": 0.674,
+   "mice": 0.314,
+   "spline": -0.015,
+   "em_mvn": 0.151,
+   "gp_local": -0.616,
+   "locf": -0.836,
+   "analog_knn": 0.285,
+   "normal_ratio": 0.674,
+   "flow_move": 0.821,
+   "flow_dar": 0.864,
+   "pca_iterative": -0.045,
+   "kriging": 0.645,
+   "linear_regression_resid": 0.293,
+   "matrix_completion": -0.821,
+   "ssa": -1.177,
+   "flow_seasonal_percentile": -1.186,
+   "climatology_mean": -1.335,
+   "harmonic_regression": -1.408,
+   "climatology_median": -1.25,
+   "nearest_neighbor": -1.436,
+   "idw": -1.363
+  },
+  "sediment": {
+   "mice": 1.191,
+   "lagged_regression": 1.199,
+   "pca_iterative": 0.008,
+   "sed_wrtds": 0.726,
+   "sed_rating_smear": 0.686,
+   "linear_regression": 0.686,
+   "sed_rating": 0.686,
+   "sed_rating_limb": 1.231,
+   "dynreg_arma": 0.828,
+   "linear_regression_resid": 0.252,
+   "xgboost": 1.01,
+   "random_forest": 1.002,
+   "hist_gradient_boosting": 0.529,
+   "sed_gbm": 1.049,
+   "extra_trees": 0.986,
+   "analog_knn": 0.371,
+   "sed_rating_seasonal": 0.702,
+   "normal_ratio": -0.544,
+   "moving_median": -0.497,
+   "lightgbm": 0.458,
+   "spline": -1.112,
+   "moving_mean": -0.442,
+   "svr": 0.142,
+   "akima": -0.639,
+   "em_mvn": -0.292,
+   "stl_interp": -0.363,
+   "locf": -0.773,
+   "pchip": -0.41,
+   "linear": -0.458,
+   "gp_local": -0.805,
+   "climatology_mean": -0.485,
+   "climatology_median": -0.501,
+   "state_space_uc": -0.45,
+   "harmonic_regression": -0.726,
+   "arima_kalman": -0.45,
+   "idw": -0.963,
+   "nearest_neighbor": -0.963,
+   "matrix_completion": -1.373,
+   "ssa": -1.467,
+   "mlp": -0.032
+  },
+  "temperature": {
+   "hist_gradient_boosting": 1.15,
+   "lightgbm": 1.136,
+   "xgboost": 1.179,
+   "mlp": 0.936,
+   "dynreg_arma": 0.721,
+   "svr": 0.793,
+   "extra_trees": 0.936,
+   "random_forest": 0.936,
+   "lagged_regression": 0.35,
+   "normal_ratio": 0.25,
+   "mice": 0.564,
+   "pca_iterative": 0.479,
+   "em_mvn": 0.521,
+   "temp_neighbor_elevation": 0.607,
+   "linear_regression": 0.393,
+   "analog_knn": 0.35,
+   "linear_regression_resid": 0.164,
+   "matrix_completion": 0.05,
+   "moving_mean": -0.479,
+   "linear": -0.257,
+   "temp_diurnal_anomaly": -0.257,
+   "moving_median": -0.55,
+   "stl_interp": -0.421,
+   "state_space_uc": -0.25,
+   "arima_kalman": -0.15,
+   "gp_local": -0.75,
+   "harmonic_regression": -0.479,
+   "climatology_median": -0.55,
+   "climatology_mean": -0.479,
+   "ssa": -0.879,
+   "pchip": -0.764,
+   "idw": -0.864,
+   "locf": -1.136,
+   "nearest_neighbor": -1.079,
+   "akima": -0.95,
+   "spline": -1.221
+  },
+  "tide": {
+   "tide_utide": 1.354,
+   "tide_harmonic_river": 1.526,
+   "tide_harmonic_ar": 1.299,
+   "tide_harmonic_nonodal": 1.204,
+   "tide_harmonic": 1.059,
+   "arima_kalman": 0.631,
+   "extra_trees": 0.356,
+   "ssa": 0.837,
+   "random_forest": 0.314,
+   "lightgbm": 0.486,
+   "svr": -0.089,
+   "gp_local": -0.021,
+   "xgboost": 0.407,
+   "mlp": -0.361,
+   "hist_gradient_boosting": 0.382,
+   "harmonic_regression": -0.286,
+   "state_space_uc": -0.746,
+   "stl_interp": -0.228,
+   "moving_mean": -0.569,
+   "linear": -1.032,
+   "moving_median": -0.892,
+   "pchip": -1.204,
+   "locf": -1.144,
+   "akima": -1.422,
+   "spline": -1.495,
+   "dynreg_arma": 0.214,
+   "linear_regression_resid": 0.186,
+   "linear_regression": 0.043,
+   "em_mvn": 0.014,
+   "lagged_regression": -0.043,
+   "pca_iterative": -0.071,
+   "mice": -0.129,
+   "matrix_completion": -0.186,
+   "normal_ratio": -0.243,
+   "idw": -0.471,
+   "nearest_neighbor": -0.5
+  },
+  "groundwater": {
+   "gw_distributed_lag": 1.236,
+   "gw_pastas": 1.034,
+   "gw_exp_response": 1.182,
+   "stl_interp": 0.993,
+   "akima": 0.669,
+   "state_space_uc": 0.966,
+   "arima_kalman": 0.074,
+   "gw_seasonal_ar": 0.953,
+   "spline": 0.75,
+   "pchip": 0.507,
+   "locf": 0.723,
+   "dynreg_arma": 0.453,
+   "xgboost": 0.493,
+   "harmonic_regression": 0.25,
+   "lightgbm": 0.358,
+   "hist_gradient_boosting": 0.304,
+   "moving_mean": 0.209,
+   "extra_trees": 0.304,
+   "moving_median": 0.115,
+   "mice": -0.264,
+   "gp_local": 0.115,
+   "random_forest": -0.007,
+   "linear": -0.074,
+   "climatology_median": -0.446,
+   "climatology_mean": -0.446,
+   "linear_regression_resid": -0.493,
+   "analog_knn": -0.236,
+   "linear_regression": -0.723,
+   "ssa": -0.696,
+   "em_mvn": -0.777,
+   "matrix_completion": -0.75,
+   "pca_iterative": -0.615,
+   "svr": -0.966,
+   "normal_ratio": -1.101,
+   "lagged_regression": -0.615,
+   "mlp": -1.061,
+   "idw": -1.223,
+   "nearest_neighbor": -1.196
+  }
+ },
+ "support": {
+  "rainfall": {
+   "random_forest": [
+    58,
+    60
+   ],
+   "xgboost": [
+    46,
+    60
+   ],
+   "lightgbm": [
+    51,
+    60
+   ],
+   "extra_trees": [
+    58,
+    60
+   ],
+   "nearest_neighbor": [
+    28,
+    41
+   ],
+   "rain_quantile_mapping": [
+    57,
+    60
+   ],
+   "hist_gradient_boosting": [
+    53,
+    60
+   ],
+   "rain_local_scaling": [
+    58,
+    60
+   ],
+   "idw": [
+    31,
+    41
+   ],
+   "mlp": [
+    44,
+    60
+   ],
+   "kriging": [
+    31,
+    40
+   ],
+   "rain_two_step": [
+    20,
+    56
+   ],
+   "pchip": [
+    6,
+    60
+   ],
+   "rain_regression_merge": [
+    50,
+    60
+   ],
+   "linear": [
+    3,
+    60
+   ],
+   "rain_simolo": [
+    32,
+    41
+   ],
+   "akima": [
+    3,
+    60
+   ],
+   "normal_ratio": [
+    22,
+    41
+   ],
+   "lagged_regression": [
+    5,
+    41
+   ],
+   "locf": [
+    5,
+    60
+   ],
+   "analog_knn": [
+    13,
+    56
+   ],
+   "mice": [
+    12,
+    56
+   ],
+   "linear_regression": [
+    4,
+    41
+   ],
+   "em_mvn": [
+    4,
+    56
+   ],
+   "svr": [
+    12,
+    60
+   ],
+   "dynreg_arma": [
+    2,
+    56
+   ],
+   "pca_iterative": [
+    19,
+    56
+   ],
+   "linear_regression_resid": [
+    5,
+    41
+   ],
+   "rain_weather_generator": [
+    19,
+    55
+   ],
+   "spline": [
+    1,
+    60
+   ],
+   "moving_mean": [
+    2,
+    60
+   ],
+   "moving_median": [
+    2,
+    60
+   ],
+   "ssa": [
+    0,
+    60
+   ],
+   "matrix_completion": [
+    0,
+    56
+   ],
+   "state_space_uc": [
+    4,
+    60
+   ],
+   "arima_kalman": [
+    4,
+    60
+   ],
+   "gp_local": [
+    0,
+    60
+   ],
+   "stl_interp": [
+    3,
+    60
+   ],
+   "climatology_median": [
+    1,
+    60
+   ],
+   "climatology_mean": [
+    6,
+    60
+   ],
+   "harmonic_regression": [
+    0,
+    60
+   ]
+  },
+  "streamflow": {
+   "dynreg_arma": [
+    12,
+    15
+   ],
+   "flow_gr4j_errcorr": [
+    13,
+    15
+   ],
+   "mlp": [
+    14,
+    15
+   ],
+   "akima": [
+    6,
+    15
+   ],
+   "flow_gr4j": [
+    8,
+    15
+   ],
+   "pchip": [
+    4,
+    15
+   ],
+   "xgboost": [
+    9,
+    15
+   ],
+   "stl_interp": [
+    5,
+    15
+   ],
+   "lightgbm": [
+    7,
+    15
+   ],
+   "flow_fdc_transfer": [
+    9,
+    10
+   ],
+   "hist_gradient_boosting": [
+    8,
+    15
+   ],
+   "moving_median": [
+    1,
+    15
+   ],
+   "random_forest": [
+    7,
+    15
+   ],
+   "moving_mean": [
+    1,
+    15
+   ],
+   "arima_kalman": [
+    1,
+    15
+   ],
+   "linear": [
+    0,
+    15
+   ],
+   "flow_recession": [
+    0,
+    15
+   ],
+   "extra_trees": [
+    7,
+    15
+   ],
+   "svr": [
+    5,
+    15
+   ],
+   "linear_regression": [
+    8,
+    10
+   ],
+   "lagged_regression": [
+    8,
+    10
+   ],
+   "state_space_uc": [
+    0,
+    15
+   ],
+   "flow_lagged_routing": [
+    8,
+    10
+   ],
+   "mice": [
+    8,
+    15
+   ],
+   "spline": [
+    5,
+    15
+   ],
+   "em_mvn": [
+    7,
+    15
+   ],
+   "gp_local": [
+    1,
+    15
+   ],
+   "locf": [
+    0,
+    15
+   ],
+   "analog_knn": [
+    5,
+    15
+   ],
+   "normal_ratio": [
+    7,
+    10
+   ],
+   "flow_move": [
+    7,
+    10
+   ],
+   "flow_dar": [
+    8,
+    10
+   ],
+   "pca_iterative": [
+    5,
+    15
+   ],
+   "kriging": [
+    7,
+    10
+   ],
+   "linear_regression_resid": [
+    4,
+    10
+   ],
+   "matrix_completion": [
+    0,
+    15
+   ],
+   "ssa": [
+    0,
+    15
+   ],
+   "flow_seasonal_percentile": [
+    0,
+    15
+   ],
+   "climatology_mean": [
+    0,
+    15
+   ],
+   "harmonic_regression": [
+    0,
+    15
+   ],
+   "climatology_median": [
+    0,
+    15
+   ],
+   "nearest_neighbor": [
+    0,
+    10
+   ],
+   "idw": [
+    0,
+    10
+   ]
+  },
+  "sediment": {
+   "mice": [
+    10,
+    10
+   ],
+   "lagged_regression": [
+    10,
+    10
+   ],
+   "pca_iterative": [
+    5,
+    10
+   ],
+   "sed_wrtds": [
+    6,
+    10
+   ],
+   "sed_rating_smear": [
+    5,
+    10
+   ],
+   "linear_regression": [
+    8,
+    10
+   ],
+   "sed_rating": [
+    8,
+    10
+   ],
+   "sed_rating_limb": [
+    10,
+    10
+   ],
+   "dynreg_arma": [
+    9,
+    10
+   ],
+   "linear_regression_resid": [
+    3,
+    10
+   ],
+   "xgboost": [
+    9,
+    10
+   ],
+   "random_forest": [
+    9,
+    10
+   ],
+   "hist_gradient_boosting": [
+    7,
+    10
+   ],
+   "sed_gbm": [
+    10,
+    10
+   ],
+   "extra_trees": [
+    8,
+    10
+   ],
+   "analog_knn": [
+    2,
+    10
+   ],
+   "sed_rating_seasonal": [
+    5,
+    10
+   ],
+   "normal_ratio": [
+    2,
+    10
+   ],
+   "moving_median": [
+    0,
+    10
+   ],
+   "lightgbm": [
+    6,
+    10
+   ],
+   "spline": [
+    1,
+    10
+   ],
+   "moving_mean": [
+    0,
+    10
+   ],
+   "svr": [
+    4,
+    10
+   ],
+   "akima": [
+    0,
+    10
+   ],
+   "em_mvn": [
+    0,
+    10
+   ],
+   "stl_interp": [
+    0,
+    10
+   ],
+   "locf": [
+    0,
+    10
+   ],
+   "pchip": [
+    0,
+    10
+   ],
+   "linear": [
+    0,
+    10
+   ],
+   "gp_local": [
+    0,
+    10
+   ],
+   "climatology_mean": [
+    0,
+    10
+   ],
+   "climatology_median": [
+    0,
+    10
+   ],
+   "state_space_uc": [
+    0,
+    10
+   ],
+   "harmonic_regression": [
+    0,
+    10
+   ],
+   "arima_kalman": [
+    0,
+    10
+   ],
+   "idw": [
+    0,
+    10
+   ],
+   "nearest_neighbor": [
+    0,
+    10
+   ],
+   "matrix_completion": [
+    0,
+    10
+   ],
+   "ssa": [
+    0,
+    10
+   ],
+   "mlp": [
+    3,
+    10
+   ]
+  },
+  "temperature": {
+   "hist_gradient_boosting": [
+    5,
+    5
+   ],
+   "lightgbm": [
+    5,
+    5
+   ],
+   "xgboost": [
+    5,
+    5
+   ],
+   "mlp": [
+    5,
+    5
+   ],
+   "dynreg_arma": [
+    5,
+    5
+   ],
+   "svr": [
+    5,
+    5
+   ],
+   "extra_trees": [
+    5,
+    5
+   ],
+   "random_forest": [
+    5,
+    5
+   ],
+   "lagged_regression": [
+    1,
+    5
+   ],
+   "normal_ratio": [
+    2,
+    5
+   ],
+   "mice": [
+    4,
+    5
+   ],
+   "pca_iterative": [
+    3,
+    5
+   ],
+   "em_mvn": [
+    3,
+    5
+   ],
+   "temp_neighbor_elevation": [
+    4,
+    5
+   ],
+   "linear_regression": [
+    2,
+    5
+   ],
+   "analog_knn": [
+    1,
+    5
+   ],
+   "linear_regression_resid": [
+    0,
+    5
+   ],
+   "matrix_completion": [
+    0,
+    5
+   ],
+   "moving_mean": [
+    0,
+    5
+   ],
+   "linear": [
+    0,
+    5
+   ],
+   "temp_diurnal_anomaly": [
+    0,
+    5
+   ],
+   "moving_median": [
+    0,
+    5
+   ],
+   "stl_interp": [
+    0,
+    5
+   ],
+   "state_space_uc": [
+    0,
+    5
+   ],
+   "arima_kalman": [
+    0,
+    5
+   ],
+   "gp_local": [
+    0,
+    5
+   ],
+   "harmonic_regression": [
+    0,
+    5
+   ],
+   "climatology_median": [
+    0,
+    5
+   ],
+   "climatology_mean": [
+    0,
+    5
+   ],
+   "ssa": [
+    0,
+    5
+   ],
+   "pchip": [
+    0,
+    5
+   ],
+   "idw": [
+    0,
+    5
+   ],
+   "locf": [
+    0,
+    5
+   ],
+   "nearest_neighbor": [
+    0,
+    5
+   ],
+   "akima": [
+    0,
+    5
+   ],
+   "spline": [
+    0,
+    5
+   ]
+  },
+  "tide": {
+   "tide_utide": [
+    10,
+    10
+   ],
+   "tide_harmonic_river": [
+    10,
+    10
+   ],
+   "tide_harmonic_ar": [
+    10,
+    10
+   ],
+   "tide_harmonic_nonodal": [
+    10,
+    10
+   ],
+   "tide_harmonic": [
+    10,
+    10
+   ],
+   "arima_kalman": [
+    5,
+    10
+   ],
+   "extra_trees": [
+    4,
+    10
+   ],
+   "ssa": [
+    10,
+    10
+   ],
+   "random_forest": [
+    3,
+    10
+   ],
+   "lightgbm": [
+    6,
+    10
+   ],
+   "svr": [
+    0,
+    10
+   ],
+   "gp_local": [
+    1,
+    10
+   ],
+   "xgboost": [
+    6,
+    10
+   ],
+   "mlp": [
+    0,
+    10
+   ],
+   "hist_gradient_boosting": [
+    6,
+    10
+   ],
+   "harmonic_regression": [
+    0,
+    10
+   ],
+   "state_space_uc": [
+    0,
+    10
+   ],
+   "stl_interp": [
+    0,
+    10
+   ],
+   "moving_mean": [
+    0,
+    10
+   ],
+   "linear": [
+    0,
+    10
+   ],
+   "moving_median": [
+    0,
+    10
+   ],
+   "pchip": [
+    0,
+    10
+   ],
+   "locf": [
+    0,
+    10
+   ],
+   "akima": [
+    0,
+    10
+   ],
+   "spline": [
+    0,
+    10
+   ],
+   "dynreg_arma": [
+    1,
+    1
+   ],
+   "linear_regression_resid": [
+    1,
+    1
+   ],
+   "linear_regression": [
+    0,
+    1
+   ],
+   "em_mvn": [
+    0,
+    1
+   ],
+   "lagged_regression": [
+    0,
+    1
+   ],
+   "pca_iterative": [
+    0,
+    1
+   ],
+   "mice": [
+    0,
+    1
+   ],
+   "matrix_completion": [
+    0,
+    1
+   ],
+   "normal_ratio": [
+    0,
+    1
+   ],
+   "idw": [
+    0,
+    1
+   ],
+   "nearest_neighbor": [
+    0,
+    1
+   ]
+  },
+  "groundwater": {
+   "gw_distributed_lag": [
+    5,
+    5
+   ],
+   "gw_pastas": [
+    5,
+    5
+   ],
+   "gw_exp_response": [
+    5,
+    5
+   ],
+   "stl_interp": [
+    5,
+    5
+   ],
+   "akima": [
+    4,
+    5
+   ],
+   "state_space_uc": [
+    5,
+    5
+   ],
+   "arima_kalman": [
+    2,
+    5
+   ],
+   "gw_seasonal_ar": [
+    5,
+    5
+   ],
+   "spline": [
+    5,
+    5
+   ],
+   "pchip": [
+    4,
+    5
+   ],
+   "locf": [
+    5,
+    5
+   ],
+   "dynreg_arma": [
+    3,
+    5
+   ],
+   "xgboost": [
+    4,
+    5
+   ],
+   "harmonic_regression": [
+    1,
+    5
+   ],
+   "lightgbm": [
+    2,
+    5
+   ],
+   "hist_gradient_boosting": [
+    2,
+    5
+   ],
+   "moving_mean": [
+    0,
+    5
+   ],
+   "extra_trees": [
+    1,
+    5
+   ],
+   "moving_median": [
+    0,
+    5
+   ],
+   "mice": [
+    0,
+    5
+   ],
+   "gp_local": [
+    2,
+    5
+   ],
+   "random_forest": [
+    0,
+    5
+   ],
+   "linear": [
+    0,
+    5
+   ],
+   "climatology_median": [
+    0,
+    5
+   ],
+   "climatology_mean": [
+    0,
+    5
+   ],
+   "linear_regression_resid": [
+    0,
+    5
+   ],
+   "analog_knn": [
+    0,
+    5
+   ],
+   "linear_regression": [
+    0,
+    5
+   ],
+   "ssa": [
+    0,
+    5
+   ],
+   "em_mvn": [
+    0,
+    5
+   ],
+   "matrix_completion": [
+    0,
+    5
+   ],
+   "pca_iterative": [
+    0,
+    5
+   ],
+   "svr": [
+    0,
+    5
+   ],
+   "normal_ratio": [
+    0,
+    5
+   ],
+   "lagged_regression": [
+    0,
+    5
+   ],
+   "mlp": [
+    0,
+    5
+   ],
+   "idw": [
+    0,
+    5
+   ],
+   "nearest_neighbor": [
+    0,
+    5
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+node_modules/
+manual.html
+math_in.json
+math_out.json
+package.json
+package-lock.json

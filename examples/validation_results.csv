@@ -1,0 +1,13 @@
+record,design,seed,method,rank_in_holdout,rmse,mae,bias,coverage,selected,lowest_rmse_with_90pct_coverage,hidden_observations
+discharge_cfs,ladder,1,pchip,2.284615,3174.705095,2079.612630,586.456327,1.000000,True,False,56
+discharge_cfs,ladder,1,spline,2.341026,874.960350,523.772051,-43.215646,0.464286,False,False,56
+discharge_cfs,ladder,1,linear,2.510256,3045.311720,1828.631555,-378.586169,1.000000,False,True,56
+discharge_cfs,ladder,1,locf,2.864103,5114.552068,3885.357143,2713.928571,1.000000,False,False,56
+discharge_cfs,ladder,7,spline,2.141026,4086.345122,2013.544553,1757.062761,0.464286,True,False,56
+discharge_cfs,ladder,7,pchip,2.428205,2749.742798,1914.911241,-283.051468,1.000000,False,False,56
+discharge_cfs,ladder,7,linear,2.461538,2680.542115,1873.155993,-206.032286,1.000000,False,True,56
+discharge_cfs,ladder,7,locf,2.969231,2841.828825,2123.392857,-739.107143,1.000000,False,False,56
+discharge_cfs,ladder,42,spline,2.153846,1774.432868,958.440374,-299.727300,0.464286,True,False,56
+discharge_cfs,ladder,42,pchip,2.446154,4515.446090,2797.930723,-673.953512,1.000000,False,False,56
+discharge_cfs,ladder,42,locf,2.620513,6334.852998,4430.178571,2832.321429,1.000000,False,False,56
+discharge_cfs,ladder,42,linear,2.779487,4503.386852,2844.510411,-264.757882,1.000000,False,True,56
